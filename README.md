@@ -145,7 +145,3 @@ evals/           30 questions and the scorer
 - Supersession links are hand-set for the circulars here. The RBI withdrawn watermark catches more, but SEBI has no equivalent.
 - The offline answerer quotes, so its answers read like excerpts. Claude's read better.
 - Tables inside circulars (fee schedules, annex lists) come through as flattened text.
-
-## Resume line
-
-> Built a RAG copilot over 50 RBI/SEBI circulars (PyMuPDF, BM25 + bge embeddings in Qdrant, cross-encoder reranking, FastAPI) that cites the exact circular and paragraph for every claim and warns when a cited circular has been superseded; reached 100% source recall, 100% correct supersession warnings and 90% NLI-judged faithfulness on a 30-question eval.
