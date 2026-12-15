@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circular Copilot</title>
+<style>
+  :root { --ink:#1b2430; --muted:#5d6b7a; --line:#e3e8ee; --bg:#f6f8fa; --accent:#1f5fbf; --warn-bg:#fff6e0; --warn:#8a5a00; --ins:#e3f6e8; --del:#fde7e7; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#12263f; color:#fff; padding:18px 28px; }
+  header h1 { margin:0; font-size:20px; font-weight:600; }
+  header p { margin:4px 0 0; color:#b9c7d8; font-size:13px; }
+  main { max-width:980px; margin:0 auto; padding:22px 20px 60px; }
+  .tabs { display:flex; gap:6px; margin-bottom:16px; }
+  .tabs button { border:1px solid var(--line); background:#fff; padding:8px 16px; border-radius:6px; cursor:pointer; font-size:14px; }
+  .tabs button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding:18px 20px; margin-bottom:14px; }
+  form { display:flex; gap:8px; }
+  input[type=text], select { flex:1; min-width:0; padding:10px 12px; border:1px solid #c9d2dc; border-radius:6px; font-size:15px; }
+  button.go { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:10px 18px; font-size:15px; cursor:pointer; }
+  .examples { margin-top:10px; display:flex; flex-wrap:wrap; gap:6px; }
+  .examples span { font-size:12.5px; background:#eef3fa; color:#24497a; padding:4px 10px; border-radius:12px; cursor:pointer; }
+  .answer { white-space:pre-wrap; }
+  .answer a.ref { font-size:11px; vertical-align:super; text-decoration:none; color:var(--accent); font-weight:600; padding:0 1px; }
+  .warn { background:var(--warn-bg); color:var(--warn); border:1px solid #f1d58f; border-radius:6px; padding:10px 12px; margin-top:12px; font-size:14px; }
+  .note { color:var(--muted); font-size:13px; margin-top:8px; }
+  .cite { border-top:1px solid var(--line); padding:10px 0; display:flex; gap:12px; }
+  .cite .n { font-weight:700; color:var(--accent); min-width:26px; }
+  .cite .meta { font-size:13px; color:var(--muted); }
+  .cite .meta b { color:var(--ink); }
+  .cite blockquote { margin:6px 0 0; padding-left:10px; border-left:3px solid var(--line); font-size:13.5px; color:#34404d; }
+  .tag { display:inline-block; font-size:11px; padding:1px 7px; border-radius:9px; margin-left:6px; }
+  .tag.old { background:#fde7e7; color:#9b1c1c; }
+  .tag.RBI { background:#e8eefc; color:#23408e; }
+  .tag.SEBI { background:#e6f5ef; color:#11613f; }
+  .counts span { margin-right:14px; font-weight:600; }
+  .chg { border-top:1px solid var(--line); padding:10px 0; font-size:14px; }
+  .chg .lab { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.03em; }
+  .chg.added .lab { color:#11613f; } .chg.removed .lab { color:#9b1c1c; } .chg.modified .lab { color:#8a5a00; }
+  ins { background:var(--ins); text-decoration:none; } del { background:var(--del); }
+  .hidden { display:none; }
+  .spin { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Circular Copilot</h1>
+  <p>Ask about RBI and SEBI circulars. Every answer cites the circular and paragraph, and tells you when a circular has been replaced.</p>
+</header>
+<main>
+  <div class="tabs">
+    <button id="tAsk" class="on" onclick="tab('ask')">Ask</button>
+    <button id="tCmp" onclick="tab('cmp')">Compare two circulars</button>
+    <button id="tLib" onclick="tab('lib')">Library</button>
+  </div>
+
+  <section id="ask">
+    <div class="card">
+      <form onsubmit="ask(event)">
+        <input type="text" id="q" placeholder="e.g. What changed in KYC rules this year?" autofocus>
+        <button class="go">Ask</button>
+      </form>
+      <div class="examples" id="ex"></div>
+      <div class="note" id="mode"></div>
+    </div>
+    <div id="out"></div>
+  </section>
+
+  <section id="cmp" class="hidden">
+    <div class="card">
+      <form onsubmit="cmp(event)">
+        <select id="a"></select><select id="b"></select>
+        <button class="go">Compare</button>
+      </form>
+      <div class="note">Paragraphs are matched by meaning, not by number, so renumbered paragraphs still line up.</div>
+    </div>
+    <div id="cmpOut"></div>
+  </section>
+
+  <section id="lib" class="hidden"><div class="card" id="libOut"></div></section>
+</main>
+<script>
+const EXAMPLES = [
+  "What changed in KYC rules this year?",
+  "When can a bank place a debit hold on a suspected money mule account?",
+  "What is the cooling off period for digital loans?",
+  "How often must FPIs get their KYC reviewed now?",
+  "Who can be appointed as Internal Ombudsman?",
+];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let DOCS = [];
+
+function tab(t) {
+  for (const [s, b] of [["ask","tAsk"],["cmp","tCmp"],["lib","tLib"]]) {
+    $(s).classList.toggle("hidden", s !== t); $(b).classList.toggle("on", s === t);
+  }
+}
+
+$("ex").innerHTML = EXAMPLES.map(e => `<span>${esc(e)}</span>`).join("");
+$("ex").onclick = e => { if (e.target.tagName === "SPAN") { $("q").value = e.target.textContent; ask(); } };
+
+fetch("/api/health").then(r => r.json()).then(h => {
+  $("mode").textContent = h.mode === "claude"
+    ? "Answers written by Claude from the retrieved paragraphs."
+    : "Offline mode: answers are quoted straight from the circulars (set ANTHROPIC_API_KEY for written answers).";
+});
+
+async function ask(ev) {
+  if (ev) ev.preventDefault();
+  const q = $("q").value.trim(); if (!q) return;
+  $("out").innerHTML = `<div class="card spin">Searching ${DOCS.length || 50} circulars…</div>`;
+  const r = await fetch("/api/ask", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({question:q})});
+  const a = await r.json();
+  const byN = Object.fromEntries(a.citations.map(c => [c.n, c]));
+  const text = esc(a.text).replace(/\[(\d+)\]/g, (m, n) => byN[n]
+      ? `<a class="ref" href="${esc(byN[n].link)}" target="_blank" title="${esc(byN[n].short)}">[${n}]</a>` : m);
+  let html = `<div class="card"><div class="answer">${text}</div>`;
+  for (const w of a.warnings) html += `<div class="warn">${({superseded: "Superseded: ", withdrawn: "Withdrawn: ", amended: "Amended: "})[w.kind] || ""}${esc(w.message)}</div>`;
+  if (a.notes.length) html += `<div class="note">Filters applied: ${esc(a.notes.join("; "))}</div>`;
+  html += `</div>`;
+  if (a.citations.length) {
+    html += `<div class="card"><b>Sources</b>`;
+    for (const c of a.citations) {
+      const where = [c.para && `para ${c.para}`, c.page && `page ${c.page}`].filter(Boolean).join(", ");
+      const old = a.warnings.some(w => w.kind === "superseded" && w.doc_id === c.doc_id) ? `<span class="tag old">superseded</span>` : "";
+      html += `<div class="cite"><div class="n">[${c.n}]</div><div>
+        <div class="meta"><b>${esc(c.short)}</b><span class="tag ${c.regulator}">${c.regulator}</span>${old}<br>
+        ${esc(c.date)}${where ? " · " + esc(where) : ""} · <a href="${esc(c.link)}" target="_blank">open at this paragraph</a></div>
+        <blockquote>${esc(c.quote.length > 420 ? c.quote.slice(0, 420) + "…" : c.quote)}</blockquote></div></div>`;
+    }
+    html += `</div>`;
+  }
+  $("out").innerHTML = html;
+}
+
+async function cmp(ev) {
+  ev.preventDefault();
+  $("cmpOut").innerHTML = `<div class="card spin">Matching paragraphs…</div>`;
+  const r = await fetch("/api/compare", {method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({old_id:$("a").value, new_id:$("b").value})});
+  const d = await r.json();
+  let html = `<div class="card"><b>${esc(d.old.short)}</b> (${d.old.date}, ${d.old.paragraphs} paras) → <b>${esc(d.new.short)}</b> (${d.new.date}, ${d.new.paragraphs} paras)
+    <div class="counts" style="margin-top:8px"><span style="color:#11613f">${d.counts.added} added</span><span style="color:#8a5a00">${d.counts.modified} modified</span><span style="color:#9b1c1c">${d.counts.removed} removed</span></div></div><div class="card">`;
+  for (const c of d.changes) {
+    if (c.type === "modified") html += `<div class="chg modified"><div class="lab">Modified · para ${esc(c.old_para||"-")} → ${esc(c.new_para||"-")}</div>${c.diff_html}</div>`;
+    else html += `<div class="chg ${c.type}"><div class="lab">${c.type} · para ${esc((c.new_para || c.old_para) || "-")}</div>${esc(c.text)}</div>`;
+  }
+  $("cmpOut").innerHTML = html + `</div>`;
+}
+
+fetch("/api/circulars").then(r => r.json()).then(docs => {
+  DOCS = docs;
+  const opts = docs.map(d => `<option value="${d.id}">${esc(d.short)} (${d.date})</option>`).join("");
+  $("a").innerHTML = opts; $("b").innerHTML = opts;
+  const pair = docs.find(d => d.superseded_by.length && d.id.startsWith("sebi-ia"));
+  if (pair) { $("a").value = pair.id; $("b").value = pair.superseded_by[0]; }
+  const name = id => (docs.find(d => d.id === id) || {}).short || id;
+  $("libOut").innerHTML = `<b>${docs.length} circulars</b>` + docs.map(d => `<div class="cite"><div>
+     <div class="meta"><b>${esc(d.short)}</b><span class="tag ${d.regulator}">${d.regulator}</span>${d.superseded_by.length ? '<span class="tag old">superseded</span>' : ""}<br>
+     ${d.date} · <a href="${esc(d.url)}" target="_blank">source</a>
+     ${d.superseded_by.length ? "<br>Replaced by " + esc(d.superseded_by.map(name).join(", ")) : ""}
+     ${d.amended_by.length ? "<br>Amended by " + esc(d.amended_by.map(name).join(", ")) : ""}</div></div></div>`).join("");
+});
+</script>
+</body>
+</html>

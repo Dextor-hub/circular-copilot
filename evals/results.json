@@ -1,0 +1,439 @@
+{
+  "summary": {
+    "answerer": "offline",
+    "judge": "cross-encoder/nli-deberta-v3-xsmall",
+    "questions": 30,
+    "faithfulness": [
+      0.8950617283950618,
+      27
+    ],
+    "citation_accuracy": [
+      0.7654320987654322,
+      27
+    ],
+    "source_recall": [
+      1.0,
+      27
+    ],
+    "lineage_warning_accuracy": [
+      1.0,
+      27
+    ],
+    "refusal_rate_out_of_scope": [
+      0.6666666666666666,
+      3
+    ],
+    "seconds_per_question": 11.8
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "question": "What changed in KYC rules this year?",
+      "found": true,
+      "cited": [
+        "sebi-fatca-2026",
+        "rbi-kyc-cb-amd-2026-sep",
+        "sebi-proi-kyc-2026",
+        "rbi-kyc-cb-amd-2026-nov"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 0.5,
+      "lineage_ok": true
+    },
+    {
+      "id": "q02",
+      "question": "When can a bank put a debit hold on a suspected money mule account?",
+      "found": true,
+      "cited": [
+        "rbi-kyc-cb-2025",
+        "rbi-kyc-cb-amd-2026-nov",
+        "rbi-kyc-pb-amd-2026",
+        "rbi-kyc-cb-amd-2026-nov"
+      ],
+      "citation_precision": 0.75,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q03",
+      "question": "After a debit hold is placed, how long does the account holder have to explain the transaction?",
+      "found": true,
+      "cited": [
+        "rbi-kyc-cb-2025",
+        "rbi-kyc-pb-amd-2026",
+        "rbi-kyc-cb-amd-2026-nov",
+        "rbi-kyc-cb-2025"
+      ],
+      "citation_precision": 0.5,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q04",
+      "question": "From when does the debit hold SOP for highly suspicious accounts apply?",
+      "found": true,
+      "cited": [
+        "rbi-kyc-cb-2025",
+        "rbi-kyc-pb-amd-2026",
+        "rbi-kyc-pb-amd-2026",
+        "rbi-kyc-cb-amd-2026-nov"
+      ],
+      "citation_precision": 0.75,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q05",
+      "question": "How does RBI define a money mule account?",
+      "found": true,
+      "cited": [
+        "rbi-kyc-cb-2025",
+        "rbi-kyc-cb-amd-2026-nov",
+        "rbi-kyc-pb-amd-2026"
+      ],
+      "citation_precision": 0.6666666666666666,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q06",
+      "question": "What did the September 2026 KYC amendment change about certified copies of Aadhaar?",
+      "found": true,
+      "cited": [
+        "rbi-kyc-cb-amd-2026-sep",
+        "rbi-kyc-cb-2025",
+        "sebi-kra-2026"
+      ],
+      "citation_precision": 0.3333333333333333,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q07",
+      "question": "Which bank is responsible for updating a customer's KYC record in CKYCR?",
+      "found": true,
+      "cited": [
+        "rbi-kyc-cb-2025",
+        "rbi-kyc-cb-amd-2025-dec",
+        "sebi-kyc-mc-2023",
+        "sebi-kra-2026"
+      ],
+      "citation_precision": 0.5,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q08",
+      "question": "What are the credit and balance limits on a small account?",
+      "found": true,
+      "cited": [
+        "rbi-kyc-cb-2025",
+        "rbi-kyc-md-2016"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 0.5,
+      "lineage_ok": true
+    },
+    {
+      "id": "q09",
+      "question": "Within how many days must an intermediary upload a new client's KYC to the KRA?",
+      "found": true,
+      "cited": [
+        "sebi-kra-2026",
+        "sebi-kyc-mc-2023",
+        "sebi-proi-kyc-2026"
+      ],
+      "citation_precision": 0.6666666666666666,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q10",
+      "question": "When is a KYC record tagged as validated and made portable across intermediaries?",
+      "found": true,
+      "cited": [
+        "sebi-kra-2026",
+        "sebi-proi-kyc-2026"
+      ],
+      "citation_precision": 0.5,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q11",
+      "question": "How has SEBI changed the periodicity of KYC review for FPIs?",
+      "found": true,
+      "cited": [
+        "sebi-fpi-kyc-2026",
+        "sebi-kyc-mc-2023",
+        "sebi-proi-kyc-2026",
+        "sebi-kra-2026"
+      ],
+      "citation_precision": 0.25,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q12",
+      "question": "Who counts as an individual PROI client for KYC purposes?",
+      "found": true,
+      "cited": [
+        "sebi-proi-kyc-2026",
+        "sebi-proi-kyc-2026",
+        "sebi-proi-kyc-2026"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q13",
+      "question": "Why did SEBI revise FATCA and CRS reporting requirements for intermediaries?",
+      "found": true,
+      "cited": [
+        "sebi-fatca-2026",
+        "sebi-ra-mc-2026",
+        "sebi-ia-mc-2026"
+      ],
+      "citation_precision": 0.3333333333333333,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q14",
+      "question": "Do research analysts still have to keep call recordings of institutional clients?",
+      "found": true,
+      "cited": [
+        "sebi-ra-calls-2026",
+        "sebi-ra-calls-2026",
+        "sebi-ra-mc-2026",
+        "sebi-ra-mc-2026"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 0.75,
+      "lineage_ok": true
+    },
+    {
+      "id": "q15",
+      "question": "Can an investment adviser decide on its own that an investor is accredited?",
+      "found": true,
+      "cited": [
+        "sebi-ai-2026"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q16",
+      "question": "How must MIIs conduct disaster recovery drills?",
+      "found": true,
+      "cited": [
+        "sebi-mii-bcp-2026",
+        "sebi-mii-bcp-2026",
+        "sebi-mii-bcp-2026"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 0.5,
+      "lineage_ok": true
+    },
+    {
+      "id": "q17",
+      "question": "What is the cooling-off period on a digital loan?",
+      "found": true,
+      "cited": [
+        "rbi-dl-2022",
+        "rbi-dl-2022",
+        "rbi-dl-2025"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q18",
+      "question": "What is the cap on default loss guarantee cover in digital lending?",
+      "found": true,
+      "cited": [
+        "rbi-dlg-2023",
+        "rbi-dl-2022",
+        "rbi-dl-2025"
+      ],
+      "citation_precision": 0.6666666666666666,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q19",
+      "question": "Who can be appointed as Internal Ombudsman in a commercial bank?",
+      "found": true,
+      "cited": [
+        "rbi-io-cb-2026",
+        "rbi-io-cb-2026",
+        "rbi-io-md-2023",
+        "rbi-io-md-2023"
+      ],
+      "citation_precision": 0.5,
+      "source_hit": true,
+      "faithfulness": 0.75,
+      "lineage_ok": true
+    },
+    {
+      "id": "q20",
+      "question": "What did the 2023 Internal Ombudsman master direction say about the tenure of the Internal Ombudsman?",
+      "found": true,
+      "cited": [
+        "rbi-io-md-2023",
+        "rbi-io-cb-2026",
+        "rbi-io-cb-2026",
+        "rbi-io-md-2023"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 0.75,
+      "lineage_ok": true
+    },
+    {
+      "id": "q21",
+      "question": "What must a bank do before classifying an account as fraud?",
+      "found": true,
+      "cited": [
+        "rbi-frm-cb-2026",
+        "rbi-frm-md-2024",
+        "rbi-frm-cb-2026",
+        "rbi-frm-cb-2026"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q22",
+      "question": "What are the new rules on additional factor of authentication for digital payments?",
+      "found": true,
+      "cited": [
+        "rbi-auth-2025",
+        "rbi-pso-cyber-2026"
+      ],
+      "citation_precision": 0.5,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q23",
+      "question": "Which number series should banks use for transactional and service calls to customers?",
+      "found": true,
+      "cited": [
+        "rbi-fraud-calls-2025",
+        "rbi-fraud-calls-2025",
+        "rbi-fraud-calls-2025"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q24",
+      "question": "How does RBI's AI guidance define agentic AI?",
+      "found": true,
+      "cited": [
+        "rbi-raai-2026",
+        "rbi-raai-2026",
+        "rbi-raai-2026"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 0.6666666666666666,
+      "lineage_ok": true
+    },
+    {
+      "id": "q25",
+      "question": "Can lenders charge penal interest on loans?",
+      "found": true,
+      "cited": [
+        "rbi-dl-2022",
+        "rbi-penal-2023",
+        "rbi-penal-2023",
+        "rbi-penal-2023"
+      ],
+      "citation_precision": 0.75,
+      "source_hit": true,
+      "faithfulness": 0.75,
+      "lineage_ok": true
+    },
+    {
+      "id": "q26",
+      "question": "When does a savings account become inoperative?",
+      "found": true,
+      "cited": [
+        "rbi-inoperative-2024",
+        "rbi-inoperative-2024",
+        "rbi-inoperative-2024"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q27",
+      "question": "Who is responsible for oversight of cyber risk at a payment system operator?",
+      "found": true,
+      "cited": [
+        "rbi-pso-cyber-2026",
+        "rbi-pso-cyber-2024",
+        "rbi-pso-cyber-2024"
+      ],
+      "citation_precision": 1.0,
+      "source_hit": true,
+      "faithfulness": 1.0,
+      "lineage_ok": true
+    },
+    {
+      "id": "q28",
+      "question": "What is the current repo rate?",
+      "found": false,
+      "cited": [],
+      "refused": true
+    },
+    {
+      "id": "q29",
+      "question": "What are IRDAI's rules on cashless health insurance claims?",
+      "found": false,
+      "cited": [],
+      "refused": true
+    },
+    {
+      "id": "q30",
+      "question": "What is the GST rate on stock broking services?",
+      "found": true,
+      "cited": [
+        "sebi-ra-mc-2026",
+        "sebi-ra-mc-2025",
+        "rbi-kyc-cb-2025"
+      ],
+      "refused": false
+    }
+  ]
+}

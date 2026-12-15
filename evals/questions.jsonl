@@ -1,0 +1,30 @@
+{"id": "q01", "question": "What changed in KYC rules this year?", "gold_docs": ["rbi-kyc-cb-amd-2026-sep", "rbi-kyc-cb-amd-2026-nov", "rbi-kyc-pb-amd-2026", "sebi-kra-2026", "sebi-proi-kyc-2026", "sebi-fpi-kyc-2026", "sebi-fatca-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q02", "question": "When can a bank put a debit hold on a suspected money mule account?", "gold_docs": ["rbi-kyc-cb-amd-2026-nov"], "acceptable_docs": ["rbi-kyc-pb-amd-2026"], "expect_warning": false}
+{"id": "q03", "question": "After a debit hold is placed, how long does the account holder have to explain the transaction?", "gold_docs": ["rbi-kyc-cb-amd-2026-nov"], "acceptable_docs": ["rbi-kyc-pb-amd-2026"], "expect_warning": false}
+{"id": "q04", "question": "From when does the debit hold SOP for highly suspicious accounts apply?", "gold_docs": ["rbi-kyc-cb-amd-2026-nov", "rbi-kyc-pb-amd-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q05", "question": "How does RBI define a money mule account?", "gold_docs": ["rbi-kyc-cb-amd-2026-nov", "rbi-kyc-pb-amd-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q06", "question": "What did the September 2026 KYC amendment change about certified copies of Aadhaar?", "gold_docs": ["rbi-kyc-cb-amd-2026-sep"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q07", "question": "Which bank is responsible for updating a customer's KYC record in CKYCR?", "gold_docs": ["rbi-kyc-cb-amd-2025-dec"], "acceptable_docs": ["rbi-kyc-cb-2025"], "expect_warning": false}
+{"id": "q08", "question": "What are the credit and balance limits on a small account?", "gold_docs": ["rbi-kyc-cb-2025"], "acceptable_docs": ["rbi-kyc-md-2016"], "expect_warning": false}
+{"id": "q09", "question": "Within how many days must an intermediary upload a new client's KYC to the KRA?", "gold_docs": ["sebi-kra-2026"], "acceptable_docs": ["sebi-kyc-mc-2023"], "expect_warning": false}
+{"id": "q10", "question": "When is a KYC record tagged as validated and made portable across intermediaries?", "gold_docs": ["sebi-kra-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q11", "question": "How has SEBI changed the periodicity of KYC review for FPIs?", "gold_docs": ["sebi-fpi-kyc-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q12", "question": "Who counts as an individual PROI client for KYC purposes?", "gold_docs": ["sebi-proi-kyc-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q13", "question": "Why did SEBI revise FATCA and CRS reporting requirements for intermediaries?", "gold_docs": ["sebi-fatca-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q14", "question": "Do research analysts still have to keep call recordings of institutional clients?", "gold_docs": ["sebi-ra-calls-2026"], "acceptable_docs": ["sebi-ra-mc-2026"], "expect_warning": false}
+{"id": "q15", "question": "Can an investment adviser decide on its own that an investor is accredited?", "gold_docs": ["sebi-ai-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q16", "question": "How must MIIs conduct disaster recovery drills?", "gold_docs": ["sebi-mii-bcp-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q17", "question": "What is the cooling-off period on a digital loan?", "gold_docs": ["rbi-dl-2025"], "acceptable_docs": ["rbi-dl-2022"], "expect_warning": true}
+{"id": "q18", "question": "What is the cap on default loss guarantee cover in digital lending?", "gold_docs": ["rbi-dl-2025"], "acceptable_docs": ["rbi-dlg-2023"], "expect_warning": true}
+{"id": "q19", "question": "Who can be appointed as Internal Ombudsman in a commercial bank?", "gold_docs": ["rbi-io-cb-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q20", "question": "What did the 2023 Internal Ombudsman master direction say about the tenure of the Internal Ombudsman?", "gold_docs": ["rbi-io-md-2023"], "acceptable_docs": ["rbi-io-cb-2026"], "expect_warning": true}
+{"id": "q21", "question": "What must a bank do before classifying an account as fraud?", "gold_docs": ["rbi-frm-cb-2026"], "acceptable_docs": ["rbi-frm-md-2024"], "expect_warning": false}
+{"id": "q22", "question": "What are the new rules on additional factor of authentication for digital payments?", "gold_docs": ["rbi-auth-2025"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q23", "question": "Which number series should banks use for transactional and service calls to customers?", "gold_docs": ["rbi-fraud-calls-2025"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q24", "question": "How does RBI's AI guidance define agentic AI?", "gold_docs": ["rbi-raai-2026"], "acceptable_docs": [], "expect_warning": false}
+{"id": "q25", "question": "Can lenders charge penal interest on loans?", "gold_docs": ["rbi-penal-2023"], "acceptable_docs": [], "expect_warning": true}
+{"id": "q26", "question": "When does a savings account become inoperative?", "gold_docs": ["rbi-inoperative-2024"], "acceptable_docs": ["rbi-inoperative-amd-2025"], "expect_warning": true}
+{"id": "q27", "question": "Who is responsible for oversight of cyber risk at a payment system operator?", "gold_docs": ["rbi-pso-cyber-2026"], "acceptable_docs": ["rbi-pso-cyber-2024"], "expect_warning": false}
+{"id": "q28", "question": "What is the current repo rate?", "unanswerable": true}
+{"id": "q29", "question": "What are IRDAI's rules on cashless health insurance claims?", "unanswerable": true}
+{"id": "q30", "question": "What is the GST rate on stock broking services?", "unanswerable": true}

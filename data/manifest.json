@@ -1,0 +1,655 @@
+[
+  {
+    "id": "rbi-kyc-md-2016",
+    "regulator": "RBI",
+    "short": "RBI KYC Master Direction 2016",
+    "title": "Master Direction - Know Your Customer (KYC) Direction, 2016 (updated as on August 14, 2025)",
+    "date": "2016-02-25",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566",
+    "file": "rbi-kyc-md-2016.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-kyc-amd-2023-apr",
+    "regulator": "RBI",
+    "short": "RBI KYC amendment (Apr 2023)",
+    "title": "Amendment to the Master Direction (MD) on KYC",
+    "date": "2023-04-28",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12497&Mode=0",
+    "file": "rbi-kyc-amd-2023-apr.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-md-2016"
+    ]
+  },
+  {
+    "id": "rbi-kyc-wire-2023",
+    "regulator": "RBI",
+    "short": "RBI KYC amendment on wire transfers (May 2023)",
+    "title": "Amendment to the Master Direction (MD) on KYC - Instructions on Wire Transfer",
+    "date": "2023-05-04",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12498&Mode=0",
+    "file": "rbi-kyc-wire-2023.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-md-2016"
+    ]
+  },
+  {
+    "id": "rbi-kyc-amd-2023-oct",
+    "regulator": "RBI",
+    "short": "RBI KYC amendment (Oct 2023)",
+    "title": "Amendment to the Master Direction (MD) on KYC",
+    "date": "2023-10-17",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12549&Mode=0",
+    "file": "rbi-kyc-amd-2023-oct.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-md-2016"
+    ]
+  },
+  {
+    "id": "rbi-kyc-amd-2024-jan",
+    "regulator": "RBI",
+    "short": "RBI KYC amendment (Jan 2024)",
+    "title": "Amendment to the Master Direction (MD) on KYC",
+    "date": "2024-01-04",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12593&Mode=0",
+    "file": "rbi-kyc-amd-2024-jan.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-md-2016"
+    ]
+  },
+  {
+    "id": "rbi-kyc-amd-2024-nov",
+    "regulator": "RBI",
+    "short": "RBI KYC amendment (Nov 2024)",
+    "title": "Amendment to the Master Direction - Know Your Customer (KYC) Direction, 2016",
+    "date": "2024-11-06",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12746&Mode=0",
+    "file": "rbi-kyc-amd-2024-nov.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-md-2016"
+    ]
+  },
+  {
+    "id": "rbi-kyc-periodic-2025",
+    "regulator": "RBI",
+    "short": "RBI periodic KYC updation circular (Jun 2025)",
+    "title": "Updation/ Periodic Updation of KYC - Revised Instructions",
+    "date": "2025-06-12",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12865&Mode=0",
+    "file": "rbi-kyc-periodic-2025.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-md-2016"
+    ]
+  },
+  {
+    "id": "rbi-kyc-amd-2025-jun",
+    "regulator": "RBI",
+    "short": "RBI KYC Amendment Directions (Jun 2025)",
+    "title": "Reserve Bank of India (Know Your Customer (KYC)) (Amendment) Directions, 2025",
+    "date": "2025-06-12",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12866&Mode=0",
+    "file": "rbi-kyc-amd-2025-jun.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-md-2016"
+    ]
+  },
+  {
+    "id": "rbi-kyc-amd-2025-aug",
+    "regulator": "RBI",
+    "short": "RBI KYC 2nd Amendment Directions (Aug 2025)",
+    "title": "Reserve Bank of India (Know Your Customer (KYC)) (2nd Amendment) Directions, 2025",
+    "date": "2025-08-14",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12893&Mode=0",
+    "file": "rbi-kyc-amd-2025-aug.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-md-2016"
+    ]
+  },
+  {
+    "id": "rbi-kyc-cb-2025",
+    "regulator": "RBI",
+    "short": "RBI KYC Directions 2025 (Commercial Banks)",
+    "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Directions, 2025",
+    "date": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141&Mode=0",
+    "file": "rbi-kyc-cb-2025.html",
+    "topic": "kyc",
+    "supersedes": [
+      "rbi-kyc-md-2016",
+      "rbi-kyc-amd-2023-apr",
+      "rbi-kyc-wire-2023",
+      "rbi-kyc-amd-2023-oct",
+      "rbi-kyc-amd-2024-jan",
+      "rbi-kyc-amd-2024-nov",
+      "rbi-kyc-periodic-2025",
+      "rbi-kyc-amd-2025-jun",
+      "rbi-kyc-amd-2025-aug"
+    ],
+    "amends": []
+  },
+  {
+    "id": "rbi-kyc-compliance-2025",
+    "regulator": "RBI",
+    "short": "RBI circular on compliance with KYC norms (Nov 2025)",
+    "title": "Compliance with Know Your Customer (KYC) norms",
+    "date": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13169&Mode=0",
+    "file": "rbi-kyc-compliance-2025.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-kyc-cb-amd-2025-dec",
+    "regulator": "RBI",
+    "short": "RBI KYC Amendment Directions (Dec 2025)",
+    "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Amendment Directions, 2025",
+    "date": "2025-12-29",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13242&Mode=0",
+    "file": "rbi-kyc-cb-amd-2025-dec.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-cb-2025"
+    ]
+  },
+  {
+    "id": "rbi-kyc-cb-amd-2026-sep",
+    "regulator": "RBI",
+    "short": "RBI KYC Amendment Directions (Sep 2026)",
+    "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Amendment Directions, 2026",
+    "date": "2026-09-18",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13699&Mode=0",
+    "file": "rbi-kyc-cb-amd-2026-sep.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-cb-2025"
+    ]
+  },
+  {
+    "id": "rbi-kyc-cb-amd-2026-nov",
+    "regulator": "RBI",
+    "short": "RBI KYC Second Amendment Directions (Nov 2026)",
+    "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+    "date": "2026-11-27",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13763&Mode=0",
+    "file": "rbi-kyc-cb-amd-2026-nov.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "rbi-kyc-cb-2025"
+    ]
+  },
+  {
+    "id": "rbi-kyc-pb-amd-2026",
+    "regulator": "RBI",
+    "short": "RBI KYC Amendment Directions for Payments Banks (Nov 2026)",
+    "title": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
+    "date": "2026-11-27",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13768&Mode=0",
+    "file": "rbi-kyc-pb-amd-2026.html",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-dl-2022",
+    "regulator": "RBI",
+    "short": "RBI Guidelines on Digital Lending 2022",
+    "title": "Guidelines on Digital Lending",
+    "date": "2022-09-02",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12382&Mode=0",
+    "file": "rbi-dl-2022.html",
+    "topic": "digital-lending",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-dlg-2023",
+    "regulator": "RBI",
+    "short": "RBI Default Loss Guarantee guidelines 2023",
+    "title": "Guidelines on Default Loss Guarantee (DLG) in Digital Lending",
+    "date": "2023-06-08",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12514&Mode=0",
+    "file": "rbi-dlg-2023.html",
+    "topic": "digital-lending",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-dl-2025",
+    "regulator": "RBI",
+    "short": "RBI Digital Lending Directions 2025",
+    "title": "Reserve Bank of India (Digital Lending) Directions, 2025",
+    "date": "2025-05-08",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&Mode=0",
+    "file": "rbi-dl-2025.html",
+    "topic": "digital-lending",
+    "supersedes": [
+      "rbi-dl-2022",
+      "rbi-dlg-2023"
+    ],
+    "amends": []
+  },
+  {
+    "id": "rbi-frm-md-2024",
+    "regulator": "RBI",
+    "short": "RBI Fraud Risk Management Master Directions 2024",
+    "title": "Master Directions on Fraud Risk Management in Commercial Banks (including Regional Rural Banks) and All India Financial Institutions",
+    "date": "2024-07-15",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12702&Mode=0",
+    "file": "rbi-frm-md-2024.html",
+    "topic": "fraud",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-frm-cb-2026",
+    "regulator": "RBI",
+    "short": "RBI Fraud Risk Management Directions 2026 (Commercial Banks)",
+    "title": "Reserve Bank of India (Commercial Banks - Fraud Risk Management) Directions, 2026",
+    "date": "2026-07-31",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13641&Mode=0",
+    "file": "rbi-frm-cb-2026.html",
+    "topic": "fraud",
+    "supersedes": [
+      "rbi-frm-md-2024"
+    ],
+    "amends": []
+  },
+  {
+    "id": "rbi-fraud-calls-2025",
+    "regulator": "RBI",
+    "short": "RBI circular on frauds via voice calls and SMS (Jan 2025)",
+    "title": "Prevention of financial frauds perpetrated using voice calls and SMS - Regulatory prescriptions and Institutional Safeguards",
+    "date": "2025-01-17",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12770&Mode=0",
+    "file": "rbi-fraud-calls-2025.html",
+    "topic": "fraud",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-io-md-2023",
+    "regulator": "RBI",
+    "short": "RBI Internal Ombudsman Master Direction 2023",
+    "title": "Master Direction - Reserve Bank of India (Internal Ombudsman for Regulated Entities) Directions, 2023",
+    "date": "2023-12-29",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12586&Mode=0",
+    "file": "rbi-io-md-2023.html",
+    "topic": "grievance",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-io-cb-2026",
+    "regulator": "RBI",
+    "short": "RBI Internal Ombudsman Directions 2026 (Commercial Banks)",
+    "title": "Reserve Bank of India (Commercial Banks - Internal Ombudsman) Directions, 2026",
+    "date": "2026-01-14",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13271&Mode=0",
+    "file": "rbi-io-cb-2026.html",
+    "topic": "grievance",
+    "supersedes": [
+      "rbi-io-md-2023"
+    ],
+    "amends": []
+  },
+  {
+    "id": "rbi-auth-2025",
+    "regulator": "RBI",
+    "short": "RBI Authentication Directions 2025",
+    "title": "Reserve Bank of India (Authentication mechanisms for digital payment transactions) Directions, 2025",
+    "date": "2025-09-25",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12898&Mode=0",
+    "file": "rbi-auth-2025.html",
+    "topic": "payments",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-penal-2023",
+    "regulator": "RBI",
+    "short": "RBI circular on penal charges in loan accounts (Aug 2023)",
+    "title": "Fair Lending Practice - Penal Charges in Loan Accounts",
+    "date": "2023-08-18",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12527&Mode=0",
+    "file": "rbi-penal-2023.html",
+    "topic": "lending",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-inoperative-2024",
+    "regulator": "RBI",
+    "short": "RBI inoperative accounts circular (Jan 2024)",
+    "title": "Inoperative Accounts / Unclaimed Deposits in Banks - Revised Instructions",
+    "date": "2024-01-01",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12589&Mode=0",
+    "file": "rbi-inoperative-2024.html",
+    "topic": "deposits",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-inoperative-amd-2025",
+    "regulator": "RBI",
+    "short": "RBI inoperative accounts amendment (Jun 2025)",
+    "title": "Inoperative Accounts/ Unclaimed Deposits in Banks - Revised Instructions (Amendment) 2025",
+    "date": "2025-06-12",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12864&Mode=0",
+    "file": "rbi-inoperative-amd-2025.html",
+    "topic": "deposits",
+    "supersedes": [],
+    "amends": [
+      "rbi-inoperative-2024"
+    ]
+  },
+  {
+    "id": "rbi-pso-cyber-2024",
+    "regulator": "RBI",
+    "short": "RBI Cyber Resilience Master Directions for PSOs 2024",
+    "title": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators",
+    "date": "2024-07-30",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12715&Mode=0",
+    "file": "rbi-pso-cyber-2024.html",
+    "topic": "cyber",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-pso-cyber-2026",
+    "regulator": "RBI",
+    "short": "RBI Cyber Resilience Master Directions for PSOs (Nov 2026)",
+    "title": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators (November 2026)",
+    "date": "2026-11-05",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13751&Mode=0",
+    "file": "rbi-pso-cyber-2026.html",
+    "topic": "cyber",
+    "supersedes": [
+      "rbi-pso-cyber-2024"
+    ],
+    "amends": []
+  },
+  {
+    "id": "rbi-raai-2026",
+    "regulator": "RBI",
+    "short": "RBI RAAI Guidance 2026",
+    "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+    "date": "2026-12-10",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782&Mode=0",
+    "file": "rbi-raai-2026.html",
+    "topic": "ai",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "rbi-recovery-2022",
+    "regulator": "RBI",
+    "short": "RBI circular on recovery agents (Aug 2022)",
+    "title": "Outsourcing of Financial Services - Responsibilities of regulated entities employing Recovery Agents",
+    "date": "2022-08-12",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12378&Mode=0",
+    "file": "rbi-recovery-2022.html",
+    "topic": "lending",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-kyc-mc-2023",
+    "regulator": "SEBI",
+    "short": "SEBI KYC Master Circular 2023",
+    "title": "Master Circular on Know Your Client (KYC) norms for the securities market",
+    "date": "2023-10-12",
+    "url": "https://www.sebi.gov.in/legal/master-circulars/oct-2023/master-circular-on-know-your-client-kyc-norms-for-the-securities-market_77945.html",
+    "file": "sebi-kyc-mc-2023.pdf",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-kra-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on KRA client on-boarding (Nov 2026)",
+    "title": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
+    "date": "2026-11-25",
+    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
+    "file": "sebi-kra-2026.pdf",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "sebi-kyc-mc-2023"
+    ]
+  },
+  {
+    "id": "sebi-proi-kyc-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on KYC for PROI clients (Nov 2026)",
+    "title": "Review of Know Your Client process for individual Person Resident Outside India clients",
+    "date": "2026-11-04",
+    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-know-your-client-process-for-individual-person-resident-outside-india-clients_105603.html",
+    "file": "sebi-proi-kyc-2026.pdf",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": [
+      "sebi-kyc-mc-2023"
+    ]
+  },
+  {
+    "id": "sebi-fpi-kyc-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on KYC review periodicity for FPIs (Oct 2026)",
+    "title": "Rationalisation of periodicity of KYC review for FPIs",
+    "date": "2026-10-30",
+    "url": "https://www.sebi.gov.in/legal/circulars/oct-2026/rationalisation-of-periodicity-of-kyc-review-for-fpis_105504.html",
+    "file": "sebi-fpi-kyc-2026.pdf",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-fatca-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on FATCA/CRS reporting (Nov 2026)",
+    "title": "Reporting requirement under FATCA and CRS revised through Income Tax Act, 2025 read with Income Tax Rules, 2026",
+    "date": "2026-11-11",
+    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/reporting-requirement-under-foreign-account-tax-compliance-act-fatca-and-common-reporting-standard-crs-revised-through-income-tax-act-2025-read-with-income-tax-rules-2026_105705.html",
+    "file": "sebi-fatca-2026.pdf",
+    "topic": "kyc",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-ia-mc-2025",
+    "regulator": "SEBI",
+    "short": "SEBI Investment Advisers Master Circular 2025",
+    "title": "Master Circular for Investment Advisers",
+    "date": "2025-06-27",
+    "url": "https://www.sebi.gov.in/legal/master-circulars/jun-2025/master-circular-for-investment-advisers_94821.html",
+    "file": "sebi-ia-mc-2025.pdf",
+    "topic": "intermediaries",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-ia-mc-2026",
+    "regulator": "SEBI",
+    "short": "SEBI Investment Advisers Master Circular 2026",
+    "title": "Master Circular for Investment Advisers",
+    "date": "2026-02-06",
+    "url": "https://www.sebi.gov.in/legal/master-circulars/feb-2026/master-circular-for-investment-advisers_99569.html",
+    "file": "sebi-ia-mc-2026.pdf",
+    "topic": "intermediaries",
+    "supersedes": [
+      "sebi-ia-mc-2025"
+    ],
+    "amends": []
+  },
+  {
+    "id": "sebi-ra-mc-2025",
+    "regulator": "SEBI",
+    "short": "SEBI Research Analysts Master Circular 2025",
+    "title": "Master Circular for Research Analysts",
+    "date": "2025-06-27",
+    "url": "https://www.sebi.gov.in/legal/master-circulars/jun-2025/master-circular-for-research-analysts_94840.html",
+    "file": "sebi-ra-mc-2025.pdf",
+    "topic": "intermediaries",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-ra-mc-2026",
+    "regulator": "SEBI",
+    "short": "SEBI Research Analysts Master Circular 2026",
+    "title": "Master Circular for Research Analysts",
+    "date": "2026-02-06",
+    "url": "https://www.sebi.gov.in/legal/master-circulars/feb-2026/master-circular-for-research-analysts_99571.html",
+    "file": "sebi-ra-mc-2026.pdf",
+    "topic": "intermediaries",
+    "supersedes": [
+      "sebi-ra-mc-2025"
+    ],
+    "amends": []
+  },
+  {
+    "id": "sebi-ra-calls-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on RA call records (Oct 2026)",
+    "title": "Review of regulatory requirement for maintenance of call records of institutional clients by Research Analysts or Research Entities",
+    "date": "2026-10-23",
+    "url": "https://www.sebi.gov.in/legal/circulars/oct-2026/review-of-regulatory-requirement-for-maintenance-of-call-records-of-institutional-clients-by-research-analysts-or-research-entities_105400.html",
+    "file": "sebi-ra-calls-2026.pdf",
+    "topic": "intermediaries",
+    "supersedes": [],
+    "amends": [
+      "sebi-ra-mc-2026"
+    ]
+  },
+  {
+    "id": "sebi-ai-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on accredited investors (Nov 2026)",
+    "title": "Review of the framework for Accredited Investors",
+    "date": "2026-11-05",
+    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-the-framework-for-accredited-investors_105618.html",
+    "file": "sebi-ai-2026.pdf",
+    "topic": "investors",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-mii-bcp-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on MII BCP and DR (Dec 2026)",
+    "title": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+    "date": "2026-12-03",
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+    "file": "sebi-mii-bcp-2026.pdf",
+    "topic": "cyber",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-mii-techgov-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on tech governance of MII subsidiaries (Dec 2026)",
+    "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+    "date": "2026-12-01",
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+    "file": "sebi-mii-techgov-2026.pdf",
+    "topic": "cyber",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-accessibility-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular extending digital accessibility timelines (Oct 2026)",
+    "title": "Extension of timeline with respect to compliance of Digital Accessibility Circulars",
+    "date": "2026-10-30",
+    "url": "https://www.sebi.gov.in/legal/circulars/oct-2026/extension-of-timeline-with-respect-to-compliance-of-digital-accessibility-circulars_105523.html",
+    "file": "sebi-accessibility-2026.pdf",
+    "topic": "accessibility",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-cra-reporting-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on CRA periodic reporting (Dec 2026)",
+    "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+    "date": "2026-12-15",
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+    "file": "sebi-cra-reporting-2026.pdf",
+    "topic": "intermediaries",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-amc-remuneration-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on AMC executive remuneration disclosures (Dec 2026)",
+    "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+    "date": "2026-12-15",
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+    "file": "sebi-amc-remuneration-2026.pdf",
+    "topic": "mutual-funds",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-commodity-margin-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on commodity derivatives margins (Nov 2026)",
+    "title": "Review of Margin Framework for Commodity Derivatives Segment",
+    "date": "2026-11-17",
+    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-margin-framework-for-commodity-derivatives-segment_105799.html",
+    "file": "sebi-commodity-margin-2026.pdf",
+    "topic": "markets",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-mf-netsettle-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on MF net settlement (Nov 2026)",
+    "title": "Framework for net settlement of funds for transactions undertaken by mutual fund schemes in cash market",
+    "date": "2026-11-05",
+    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/framework-for-net-settlement-of-funds-for-transactions-undertaken-by-mutual-fund-schemes-in-cash-market_105616.html",
+    "file": "sebi-mf-netsettle-2026.pdf",
+    "topic": "mutual-funds",
+    "supersedes": [],
+    "amends": []
+  },
+  {
+    "id": "sebi-dt-timeline-2026",
+    "regulator": "SEBI",
+    "short": "SEBI circular on debenture trustee timelines (Oct 2026)",
+    "title": "Extension of timeline for compliance with terms and conditions by Debenture Trustees for carrying out activities outside the purview of SEBI",
+    "date": "2026-10-27",
+    "url": "https://www.sebi.gov.in/legal/circulars/oct-2026/extension-of-timeline-for-compliance-with-terms-and-conditions-by-debenture-trustees-dts-for-carrying-out-activities-outside-the-purview-of-sebi_105454.html",
+    "file": "sebi-dt-timeline-2026.pdf",
+    "topic": "intermediaries",
+    "supersedes": [],
+    "amends": []
+  }
+]
